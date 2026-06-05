@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OM GRAAND KESHAV | Ultra-Premium Luxury Resort & Destination Wedding Venue in Jhansi</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Experience world-class luxury at OM GRAAND KESHAV. The ultimate destination for luxury weddings, premium resort stays, corporate events, and fine dining in Bhojla, Jhansi, Uttar Pradesh. Book your dream wedding or luxury getaway today.">
+  <meta name="keywords" content="Om Graand Keshav, luxury resort Jhansi, destination wedding venue Jhansi, premium resort Uttar Pradesh, resort in Bhojla, wedding lawn Jhansi, luxury hotel Jhansi, best resort in Jhansi">
+  <meta name="author" content="OM GRAAND KESHAV">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://omgraandkeshav.com/">
+  <meta property="og:title" content="OM GRAAND KESHAV | Ultra-Premium Luxury Resort & Wedding Venue">
+  <meta property="og:description" content="Experience world-class luxury stays, destination weddings, fine dining, and event lawns at Bhojla, Jhansi.">
+  <meta property="og:image" content="./images/resort_aerial_view.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="./images/luxury_pool_side.png">
+
+  <!-- FontAwesome Icons & Stylesheet -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Custom Cursor Trail -->
+  <div class="custom-cursor" id="js-cursor"></div>
+  <div class="custom-cursor-follower" id="js-cursor-follower"></div>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="logo-container">
+      <h2>OM GRAAND KESHAV</h2>
+      <p>Luxury Resort & Celebration Destination</p>
+    </div>
+    <div class="loader-bar">
+      <div class="loader-progress"></div>
+    </div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header id="main-header">
+    <a href="#hero" class="brand-logo">
+      <h1>OM GRAAND KESHAV</h1>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="rooms.html">Stays</a></li>
+      <li><a href="celebrations.html">Weddings & Events</a></li>
+      <li><a href="dining.html">Dining</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <a href="#" class="header-cta js-open-inquiry">Book Inquiry</a>
+    <button class="mobile-nav-toggle" id="mobile-nav-btn" aria-label="Toggle Navigation">
+      <i class="fa-solid fa-bars-staggered"></i>
+    </button>
+  </header>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav-overlay" id="mobile-overlay">
+    <button class="mobile-nav-close" id="mobile-close-btn" aria-label="Close Navigation">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <ul class="mobile-nav-links">
+      <li><a href="index.html" class="mobile-link">Home</a></li>
+      <li><a href="rooms.html" class="mobile-link">Stays</a></li>
+      <li><a href="celebrations.html" class="mobile-link">Weddings & Events</a></li>
+      <li><a href="dining.html" class="mobile-link">Dining</a></li>
+      <li><a href="gallery.html" class="mobile-link">Gallery</a></li>
+      <li><a href="contact.html" class="mobile-link">Contact Us</a></li>
+      <li><a href="#" class="mobile-link js-open-inquiry" style="color: var(--gold);">Book Inquiry</a></li>
+    </ul>
+  </div>
+
+  <!-- Sticky Conversion Panel (Floating Action Buttons) -->
+  <div class="sticky-conversions">
+    <a href="#" class="sticky-btn sticky-book js-open-inquiry" aria-label="Book Now">
+      <i class="fa-regular fa-calendar-check"></i> Book Now
+    </a>
+    <a href="https://wa.me/919999999999?text=I%20am%20interested%20in%20booking%20an%20event%20at%20Om%20Graand%20Keshav" target="_blank" class="sticky-btn sticky-whatsapp" aria-label="WhatsApp Inquiry">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <a href="tel:+919999999999" class="sticky-btn sticky-call" aria-label="Call Us Directly">
+      <i class="fa-solid fa-phone"></i>
+    </a>
+  </div>
+
+  <!-- SECTION 1: Luxury Hero Experience (Three.js WebGL Particle scene background) -->
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-overlay"></div>
+    <div class="hero-content" id="hero-content">
+      <span class="hero-tagline">Welcome to Infinite Elegance</span>
+      <h2 class="hero-title">Where Luxury Meets Celebration</h2>
+      <p class="hero-subtitle">Experience unforgettable weddings, premium stays, grand celebrations, and nature-inspired hospitality at Bhojla, Jhansi's premier luxury resort.</p>
+      <div class="hero-ctas">
+        <a href="#booking-cta" class="btn-primary">Book Your Event</a>
+        <a href="#showcase-3d" class="btn-secondary">Explore Resort</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll Down</span>
+      <div class="mouse">
+        <div class="wheel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: Why Choose OM GRAAND KESHAV (Glassmorphism feature cards) -->
+  <section id="why-choose">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Exquisite Hospitality</span>
+        <h2 class="section-title">The Resort Highlights</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card" data-tilt>
+          <div class="feature-icon"><i class="fa-solid fa-hotel"></i></div>
+          <h3>Luxury Accommodation</h3>
+          <p>Opulent rooms and premium suites blending modern high-end comforts with soothing nature vistas for absolute relaxation.</p>
+        </div>
+        <div class="feature-card" data-tilt>
+          <div class="feature-icon"><i class="fa-solid fa-water"></i></div>
+          <h3>Swimming Pool</h3>
+          <p>A pristine crystal-clear oasis adorned with emerald tiling, custom evening illumination, and private lounging canopies.</p>
+        </div>
+        <div class="feature-card" data-tilt>
+          <div class="feature-icon"><i class="fa-solid fa-ring"></i></div>
+          <h3>Wedding Destination</h3>
+          <p>Crafting breathtaking celebrity-grade destination weddings, from magnificent decor setups to custom curated banquets.</p>
+        </div>
+        <div class="feature-card" data-tilt>
+          <div class="feature-icon"><i class="fa-solid fa-leaf"></i></div>
+          <h3>Grand Event Lawn</h3>
+          <p>Expansive lush green lawns capable of hosting spectacular open-air social gatherings, concerts, and receptions under the stars.</p>
+        </div>
+        <div class="feature-card" data-tilt>
+          <div class="feature-icon"><i class="fa-solid fa-utensils"></i></div>
+          <h3>Fine Dining</h3>
+          <p>Indulge in a world-class culinary journey featuring chef-inspired delicacies in an atmosphere of refined elegance.</p>
+        </div>
+        <div class="feature-card" data-tilt>
+          <div class="feature-icon"><i class="fa-solid fa-briefcase"></i></div>
+          <h3>Corporate Events</h3>
+          <p>Sophisticated executive facilities, professional seminars, and dynamic meeting spaces equipped with state-of-the-art tech.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: 3D Resort Showcase (Interactive WebGL Canvas) -->
+  <section id="showcase-3d">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Immersive 3D Experience</span>
+        <h2 class="section-title">Explore Our Property</h2>
+      </div>
+      <div class="showcase-container">
+        <div class="showcase-visual">
+          <canvas id="resort-3d-canvas"></canvas>
+          <div class="hotspot-overlay" id="hotspot-overlay">
+            <h4 id="hotspot-title">OM GRAAND KESHAV</h4>
+            <p id="hotspot-desc">Use mouse to rotate. Click elements to explore specific features.</p>
+          </div>
+        </div>
+        <div class="showcase-info">
+          <p>Experience OM GRAAND KESHAV through an interactive 3D environment. Tour the layout, locate the main lawns, pool side, residential suites, and fine dining venue prior to your arrival.</p>
+          <div class="info-bullets">
+            <div class="bullet-item">
+              <i class="fa-solid fa-cubes"></i>
+              <div>
+                <h4>Interactive Property Tour</h4>
+                <p>Click labels in the 3D model to navigate dynamically to their detailed showcases.</p>
+              </div>
+            </div>
+            <div class="bullet-item">
+              <i class="fa-solid fa-compass"></i>
+              <div>
+                <h4>Architectural Planning</h4>
+                <p>Designed with natural ventilation, scenic landscaping, and premium convenience in mind.</p>
+              </div>
+            </div>
+          </div>
+          <div style="margin-top: 1rem;">
+            <a href="#" class="btn-primary js-open-inquiry">Request Site Visit</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: Luxury Wedding Experience (Storytelling) -->
+  <section id="weddings">
+    <div class="wedding-story">
+      <div class="wedding-visual scroll-zoom">
+        <img src="./images/luxury_wedding_lawn.png" alt="Grand Luxury Wedding Lawn Event at Om Graand Keshav">
+      </div>
+      <div class="wedding-content reveal-fade">
+        <span class="section-subtitle">Happily Ever After Starts Here</span>
+        <h2 class="section-title">Luxury Destination Weddings</h2>
+        <p class="wedding-text">OM GRAAND KESHAV stands as the jewel of Jhansi for destination weddings. Our sprawling landscaped lawns, grand banquet stages, and elegant decorative accents convert your dream celebration into a breathtaking reality.</p>
+        <div class="wedding-stats">
+          <div class="stat-item">
+            <span class="stat-num">2000+</span>
+            <span class="stat-label">Guest Capacity</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">5-Star</span>
+            <span class="stat-label">Catering Excellence</span>
+          </div>
+        </div>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="celebrations.html" class="btn-primary">Explore Packages</a>
+          <a href="#" class="btn-secondary js-open-inquiry">Book Inquiry</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: Resort Rooms Experience (Carousel/Slider) -->
+  <section id="rooms">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Opulent Stays</span>
+        <h2 class="section-title">Resort Rooms & Suites</h2>
+      </div>
+      <div class="rooms-carousel">
+        <div class="rooms-track-container">
+          <div class="rooms-track" id="rooms-track">
+            
+            <!-- Room 1 -->
+            <div class="room-slide">
+              <div class="room-img-container">
+                <img src="./images/luxury_suite_room.png" alt="Luxury Emperor Suite Room interior at Om Graand Keshav">
+              </div>
+              <div class="room-details">
+                <span class="room-category">Imperial Comfort</span>
+                <h3 class="room-title">Emperor Suite</h3>
+                <p class="room-desc">Our flagship room option features signature emerald-gold interiors, a spacious king-sized plush bed, standalone copper tub, private balcony, and panoramic view of Jhansi's lush nature.</p>
+                <div class="room-specs">
+                  <div class="spec-tag"><i class="fa-solid fa-maximize"></i> 850 Sq Ft</div>
+                  <div class="spec-tag"><i class="fa-solid fa-bed"></i> King Bed</div>
+                  <div class="spec-tag"><i class="fa-solid fa-tree"></i> Garden View</div>
+                </div>
+                <div class="room-actions">
+                  <div class="room-price">₹8,500 <span>/ Night</span></div>
+                  <a href="#" class="btn-primary js-open-inquiry">Book Stay</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Room 2 -->
+            <div class="room-slide">
+              <div class="room-img-container">
+                <img src="./images/resort_aerial_view.png" alt="Premium Garden Villa at Om Graand Keshav">
+              </div>
+              <div class="room-details">
+                <span class="room-category">Scenic Retreat</span>
+                <h3 class="room-title">Garden Villa</h3>
+                <p class="room-desc">Surrounded by manicured hedges and elegant flora, our villas offer isolated luxury. Features a private deck area, luxury bath, high ceilings, and tailored room-service options.</p>
+                <div class="room-specs">
+                  <div class="spec-tag"><i class="fa-solid fa-maximize"></i> 1200 Sq Ft</div>
+                  <div class="spec-tag"><i class="fa-solid fa-bed"></i> King Bed</div>
+                  <div class="spec-tag"><i class="fa-solid fa-house-chimney-window"></i> Private Deck</div>
+                </div>
+                <div class="room-actions">
+                  <div class="room-price">₹12,000 <span>/ Night</span></div>
+                  <a href="#" class="btn-primary js-open-inquiry">Book Stay</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        
+        <div class="carousel-nav" style="display: flex; justify-content: space-between; align-items: center; margin-top: 2rem;">
+          <a href="rooms.html" class="btn-secondary" style="border-color: rgba(8, 46, 30, 0.2); color: var(--primary-emerald); padding: 0.8rem 1.8rem;">Explore All Stays</a>
+          <div style="display: flex; gap: 1rem;">
+            <button class="carousel-btn" id="prev-room-btn" aria-label="Previous Slide"><i class="fa-solid fa-arrow-left"></i></button>
+            <button class="carousel-btn" id="next-room-btn" aria-label="Next Slide"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: Swimming Pool Experience -->
+  <section id="pool">
+    <div class="pool-bg scroll-zoom">
+      <img src="./images/luxury_pool_side.png" alt="Stunning Emerald Swimming Pool Side at Om Graand Keshav">
+    </div>
+    <div class="water-ripple-overlay"></div>
+    <div class="pool-content reveal-fade">
+      <span class="section-subtitle">Serene Aquatic Escape</span>
+      <h2 class="section-title">The Emerald Pool</h2>
+      <p>Submerge in total peace. Our custom-heated infinity pool features signature emerald green tiles, mirroring the beautiful clear skies by day and radiating a soft, golden bioluminescent glow after dusk. Complete with plush lounging sunbeds and custom mocktails served poolside.</p>
+      <a href="#" class="btn-primary js-open-inquiry">Reserve Pool Side Cabana</a>
+    </div>
+  </section>
+
+  <!-- SECTION 7: Fine Dining Experience -->
+  <section id="dining">
+    <div class="container">
+      <div class="dining-grid">
+        <div class="dining-visuals scroll-zoom">
+          <div class="dining-img-wrapper">
+            <img src="./images/fine_dining_restaurant.png" alt="Fine Dining Restaurant at Om Graand Keshav">
+          </div>
+          <div class="chef-badge">
+            <h4>Chef de Cuisine</h4>
+            <p>Curating authentic royal Awadhi and global fusion plates.</p>
+          </div>
+        </div>
+        <div class="dining-details reveal-fade">
+          <span class="section-subtitle">A Symphony of Flavors</span>
+          <h2 class="section-title">Gourmet Dining Experience</h2>
+          <p>Indulge your senses in a premium culinary wonderland. The restaurant at OM GRAAND KESHAV provides custom fine dining settings combining ambient luxury gold fixtures, lush emerald plush seatings, and local culinary masterpieces alongside global favorites.</p>
+          <div class="dining-features">
+            <div class="dining-feat-item">
+              <h4>Royal Atmosphere</h4>
+              <p>Chandelier-lit halls with customizable private dining nooks.</p>
+            </div>
+            <div class="dining-feat-item">
+              <h4>Farm-to-Fork</h4>
+              <p>Fresh herbs and organic greens sourced directly from our local gardens.</p>
+            </div>
+          </div>
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="dining.html" class="btn-primary">View Restaurant Details</a>
+            <a href="#" class="btn-secondary js-open-inquiry">Reserve Table</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 8: Corporate Events -->
+  <section id="corporate">
+    <div class="container">
+      <div class="corporate-layout">
+        <div class="corp-details reveal-fade">
+          <span class="section-subtitle">Excellence & Precision</span>
+          <h2 class="section-title">Corporate Meets & Seminars</h2>
+          <p>Elevate your enterprise events. From intimate high-stakes board meetings to grand corporate annual milestones, our modern facilities accommodate all configurations. Equipped with smart presentation panels, audio matrices, and tailored corporate catering.</p>
+          <div class="corp-specs-grid">
+            <div class="corp-spec-card">
+              <i class="fa-solid fa-users"></i>
+              <h4>300+ Capacity</h4>
+              <p>Flexible setups including theatre, classroom, and board clusters.</p>
+            </div>
+            <div class="corp-spec-card">
+              <i class="fa-solid fa-wifi"></i>
+              <h4>Hi-Speed Connectivity</h4>
+              <p>Enterprise-grade internet and projection facilities.</p>
+            </div>
+          </div>
+          <div>
+            <a href="#" class="btn-primary js-open-inquiry">Book Corporate Package</a>
+          </div>
+        </div>
+        <div class="corp-visual scroll-zoom">
+          <img src="./images/corporate_conference.png" alt="Modern corporate conference hall room layout at Om Graand Keshav">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 9: Photo Gallery (Advanced Masonry with Lightbox) -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Visual Storytelling</span>
+        <h2 class="section-title">Capturing the Splendour</h2>
+      </div>
+      <div class="gallery-grid">
+        
+        <div class="gallery-item tall" data-index="0">
+          <img src="./images/resort_aerial_view.png" alt="Resort Aerial View">
+          <div class="gallery-overlay">
+            <h4>Resort Aerial View</h4>
+            <p>Property Grounds</p>
+          </div>
+        </div>
+        
+        <div class="gallery-item" data-index="1">
+          <img src="./images/luxury_wedding_lawn.png" alt="Wedding Setup">
+          <div class="gallery-overlay">
+            <h4>Wedding lawn Setup</h4>
+            <p>Celebrations</p>
+          </div>
+        </div>
+
+        <div class="gallery-item wide" data-index="2">
+          <img src="./images/luxury_pool_side.png" alt="Swimming Pool Side">
+          <div class="gallery-overlay">
+            <h4>Infinity Pool</h4>
+            <p>Recreation</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-index="3">
+          <img src="./images/luxury_suite_room.png" alt="Imperial Suite">
+          <div class="gallery-overlay">
+            <h4>Emperor Suite Room</h4>
+            <p>Accommodations</p>
+          </div>
+        </div>
+
+        <div class="gallery-item tall" data-index="4">
+          <img src="./images/fine_dining_restaurant.png" alt="Gourmet Dining">
+          <div class="gallery-overlay">
+            <h4>Fine Dining Hall</h4>
+            <p>Culinary</p>
+          </div>
+        </div>
+
+        <div class="gallery-item wide" data-index="5">
+          <img src="./images/corporate_conference.png" alt="Conference Room">
+          <div class="gallery-overlay">
+            <h4>Board Room Layout</h4>
+            <p>Corporate Events</p>
+          </div>
+        </div>
+
+      </div>
+      <div style="text-align: center; margin-top: 3.5rem;">
+        <a href="gallery.html" class="btn-primary">View Full Resort Gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal Container -->
+  <div class="lightbox" id="gallery-lightbox">
+    <div class="lightbox-nav">
+      <div class="lightbox-arrow" id="lightbox-prev"><i class="fa-solid fa-chevron-left"></i></div>
+      <div class="lightbox-arrow" id="lightbox-next"><i class="fa-solid fa-chevron-right"></i></div>
+    </div>
+    <div class="lightbox-content">
+      <span class="lightbox-close" id="lightbox-close"><i class="fa-solid fa-xmark"></i></span>
+      <img src="" id="lightbox-img" alt="Enlarged gallery photo">
+      <div class="lightbox-caption" id="lightbox-caption">
+        <h4 id="lightbox-title">Image Title</h4>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 10: Guest Testimonials (Glassmorphic Slider) -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Real Experiences</span>
+        <h2 class="section-title">What Our Guests Say</h2>
+      </div>
+      
+      <div class="testimonials-container">
+        
+        <!-- Card 1 -->
+        <div class="testimonial-card active">
+          <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+          <p class="testimonial-text">"Hosting our wedding at OM GRAAND KESHAV was an absolute dream. The grand event lawn easily hosted our 1500 guests and the decoration setups looked incredibly cinematic. The service was royal and professional!"</p>
+          <div class="testimonial-author">
+            <h4>Aditya & Ritu Sharma</h4>
+            <p>Destination Wedding Guests</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="testimonial-card">
+          <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+          <p class="testimonial-text">"A perfect family getaway resort in Jhansi. The suites are highly luxurious and look out directly onto trees and landscaping. The kids loved the emerald pool, and the dining room served delicious farm-fresh menus."</p>
+          <div class="testimonial-author">
+            <h4>Meenakshi Iyer</h4>
+            <p>Premium Staycation Guest</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="testimonial-card">
+          <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+          <p class="testimonial-text">"Our company held its annual leadership conclave here. The conference rooms are modern, fully connected, and quiet. Great support staff and excellent hospitality throughout our three-day seminar."</p>
+          <div class="testimonial-author">
+            <h4>Rajesh Mehta</h4>
+            <p>VP - Capital Corp India</p>
+          </div>
+        </div>
+
+        <!-- Dot Navigation -->
+        <div class="testimonial-dots" id="testimonial-dots">
+          <span class="dot active" data-index="0"></span>
+          <span class="dot" data-index="1"></span>
+          <span class="dot" data-index="2"></span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 11: Location Experience (Map + Landmark Guides) -->
+  <section id="location">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Exquisite Location</span>
+        <h2 class="section-title">Getting Here</h2>
+      </div>
+      <div class="location-grid">
+        <div class="map-container scroll-zoom">
+          <!-- Embedded Google Maps location pointing near Bhojla, Jhansi, UP -->
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14416.71181283624!2d78.58334465485497!3d25.405786196238712!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39777144e1329c3d%3A0xc3457597f80db6b0!2sBhojla%2C%20Jhansi%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1717585000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="location-info reveal-fade">
+          <p>OM GRAAND KESHAV is situated in Bhojla, Jhansi, Uttar Pradesh. Away from metropolitan congestion yet highly accessible, it offers a peaceful green sanctuary that is ideal for destination events and family retreats.</p>
+          <div class="location-details-list">
+            <div class="loc-item">
+              <i class="fa-solid fa-map-pin"></i>
+              <div>
+                <h4>Our Address</h4>
+                <p>Bhojla, Jhansi Bypass Road, Jhansi, Uttar Pradesh - 284002, India.</p>
+              </div>
+            </div>
+            <div class="loc-item">
+              <i class="fa-solid fa-plane-departure"></i>
+              <div>
+                <h4>Key Distances</h4>
+                <p>Jhansi Railway Station: 15 mins drive | Gwalior Airport: 90 mins drive | Orchha Heritage Site: 25 mins drive.</p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <a href="https://maps.app.goo.gl/JhansiBhojla" target="_blank" class="btn-primary">Open Navigation Directions</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 12: Booking CTA (Large conversion block) -->
+  <section id="booking-cta">
+    <div class="cta-bg"></div>
+    <div class="cta-overlay"></div>
+    <div class="booking-cta-content reveal-fade">
+      <h2 class="section-title">Create Memories That Last Forever</h2>
+      <p>Whether you are designing a grand wedding banquet, planning a luxury weekend getaway, or organizing an executive conclave, OM GRAAND KESHAV promises unmatched hospitality and ultra-premium comfort.</p>
+      <div class="booking-buttons-grid">
+        <a href="#" class="btn-primary js-open-inquiry" data-event-type="wedding">Book a Wedding</a>
+        <a href="#" class="btn-primary js-open-inquiry" data-event-type="stay">Book a Stay</a>
+        <a href="#" class="btn-primary js-open-inquiry" data-event-type="corporate">Book an Event</a>
+        <a href="#location" class="btn-secondary">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 13: Luxury Footer -->
+  <footer>
+    <div class="footer-grid">
+      
+      <!-- Column 1: Brand Info -->
+      <div class="footer-col">
+        <h3>OM GRAAND <span>KESHAV</span></h3>
+        <p class="footer-about-text">An ultra-premium modern luxury resort and destination wedding venue where rich nature retreats harmonize with world-class hospitality in Jhansi, Uttar Pradesh.</p>
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-btn" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <!-- Column 2: Navigation Links -->
+      <div class="footer-col">
+        <h4>Resort Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="rooms.html">Luxury Stays</a></li>
+          <li><a href="celebrations.html">Weddings & Events</a></li>
+          <li><a href="dining.html">Dining Experiences</a></li>
+          <li><a href="gallery.html">Photo Gallery</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Event Services -->
+      <div class="footer-col">
+        <h4>Celebrations</h4>
+        <ul class="footer-links">
+          <li><a href="#" class="js-open-inquiry">Destination Weddings</a></li>
+          <li><a href="#" class="js-open-inquiry">Anniversaries & Socials</a></li>
+          <li><a href="#" class="js-open-inquiry">Corporate Seminars</a></li>
+          <li><a href="#" class="js-open-inquiry">Poolside Parties</a></li>
+          <li><a href="#" class="js-open-inquiry">Birthday Events</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Accommodation -->
+      <div class="footer-col">
+        <h4>Our Stays</h4>
+        <ul class="footer-links">
+          <li><a href="#rooms">Imperial Emperor Suite</a></li>
+          <li><a href="#rooms">Royal Garden Villas</a></li>
+          <li><a href="#rooms">Premium Family Rooms</a></li>
+          <li><a href="#rooms">Nature Retreat Cottages</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 5: Contact Direct -->
+      <div class="footer-col">
+        <h4>Inquiries</h4>
+        <ul class="footer-contact-info">
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <span>+91 99999 99999<br>+91 99999 88888</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <span>reservations@omgraandkeshav.com</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-map-location-dot"></i>
+            <span>Bhojla, Jhansi Bypass Road, Jhansi, Uttar Pradesh.</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom Copyright info -->
+    <div class="footer-bottom">
+      <p>&copy; 2026 OM GRAAND KESHAV Resort. All Rights Reserved. Crafted for Absolute Luxury.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Booking Inquiry Form Container -->
+  <div class="inquiry-modal" id="inquiry-modal-container">
+    <div class="modal-content">
+      <span class="modal-close" id="modal-close-btn"><i class="fa-solid fa-xmark"></i></span>
+      <h3>Reserve Your Memory</h3>
+      <p>Fill out the form below and our dedicated guest relationship manager will contact you within 2 hours to curate your luxury experience.</p>
+      
+      <form class="inquiry-form" id="booking-inquiry-form">
+        <div class="form-group">
+          <label for="user-name">Full Name</label>
+          <input type="text" id="user-name" required placeholder="Enter your full name">
+        </div>
+        
+        <div class="form-group">
+          <label for="user-phone">Phone Number</label>
+          <input type="tel" id="user-phone" required placeholder="Enter your contact number">
+        </div>
+
+        <div class="form-group">
+          <label for="user-email">Email Address</label>
+          <input type="email" id="user-email" required placeholder="Enter your email address">
+        </div>
+
+        <div class="form-group">
+          <label for="inquiry-type">Inquiry Type</label>
+          <select id="inquiry-type" required>
+            <option value="" disabled selected>Select what you'd like to book</option>
+            <option value="wedding">Destination Wedding / Lawn Event</option>
+            <option value="stay">Luxury Resort Room Stay</option>
+            <option value="corporate">Corporate Seminar / Meeting</option>
+            <option value="social">Social Event / Birthday Party</option>
+            <option value="dining">Fine Dining Table / Poolside Dinner</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="guest-count">Expected Guest Count</label>
+          <input type="number" id="guest-count" placeholder="Number of guests" min="1">
+        </div>
+
+        <div class="form-group">
+          <label for="event-date">Date of Event / Check-in</label>
+          <input type="date" id="event-date" required>
+        </div>
+
+        <div class="form-group">
+          <label for="user-notes">Additional Curated Requests</label>
+          <textarea id="user-notes" rows="3" placeholder="Any specific requirements (e.g. villa preference, custom floral arrangements)"></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary" style="margin-top: 1rem; width: 100%;">Submit Inquiry</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Loaded CDNs: ThreeJS, GSAP + ScrollTrigger, Lenis -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  
+  <!-- Custom JavaScript Scripts (acting as ES module hooks or inline imports) -->
+  <script src="./canvas-hero.js" type="module"></script>
+  <script src="./canvas-resort.js" type="module"></script>
+  <script src="./main.js" type="module"></script>
+</body>
+</html>
